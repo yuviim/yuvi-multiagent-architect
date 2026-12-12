@@ -1,6 +1,6 @@
 # 🤖 Yuvi's Multi-Agent AI Architect
 
-Built by Yuvaraj M — Senior ML Architect  
+Built by Yuvaraj Muniyandi, enterprise AI architect  
 Pattern: Multi-Agent Supervisor + Human-in-the-Loop (HITL)  
 Stack: LangGraph + LangChain + Anthropic Claude + Streamlit
 
